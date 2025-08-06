@@ -1,6 +1,6 @@
 # System Architecture Diagram
 
-<img width="1040" height="460" alt="Ana" src="https://github.com/user-attachments/assets/52636b78-a0c5-4a01-8118-1127677fa4bd" />
+<img width="940" height="390" alt="Ana" src="https://github.com/user-attachments/assets/52636b78-a0c5-4a01-8118-1127677fa4bd" />
 
 # State diagram
 
