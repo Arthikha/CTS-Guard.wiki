@@ -5,8 +5,9 @@
 | 1    | Finalize system architecture & components | ✅ Completed |
 | 2–3  | Set up IMU sensors on wristband and ring, test readings | ✅ Completed |
 | 4    | Implement BLE communication between modules | ✅ Completed |
-| 5–7  | Calibrate IMU sensors and test coin cell motor for feedback | 🔄 In progress |
-| 7–8  | Collect preliminary usage data (CSV logs) from tests | ⏳ Planned |
+| 5    | Test the coin cell motor | ✅ Completed |
+| 6–7  | Calibrate IMU sensors for feedback | 🔄 In progress |
+| 8    | Collect preliminary usage data (CSV logs) from tests | ⏳ Planned |
 | 8-9  | Begin AI model training using collected data | ⏳ Not started |
 | 9-10 | Integrate AI model into backend or on-device inference | ⏳ Not started |
 | 10–11 | Develop simple mobile/web dashboard for visualization and alerts | ⏳ Not started |
