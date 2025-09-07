@@ -9,7 +9,7 @@
 | 6–7  | Calibrate IMU sensors for feedback and add BLE together | 🔄 In progress |
 | 8    | Develop simple web dashboard for visualization and alerts | ⏳ Not started |
 | 8-9  | Collect preliminary usage data (CSV logs) from tests | ⏳ Planned |
-| 8-9  | Begin AI model training using collected data | ⏳ Not started |
-| 9-10 | Integrate AI model into backend or on-device inference | ⏳ Not started |
+| 9-10 | Begin AI model training using collected data | ⏳ Not started |
+| 10-11 | Integrate AI model into backend or on-device inference | ⏳ Not started |
 | 11–12 | Integrate PPG/MAX30102 sensor and verify reading |⏳ Planned |
 | 12–13 | System testing, tuning, and documentation for submission/demo | ⏳ Not started |
