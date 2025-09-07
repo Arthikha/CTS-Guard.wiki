@@ -7,7 +7,7 @@
 | 4    | Implement BLE communication between modules | ✅ Completed |
 | 5    | Test the coin cell motor | ✅ Completed |
 | 6–7  | Calibrate IMU sensors for feedback and add BLE together | 🔄 In progress |
-| 8    | Develop simple web dashboard for visualization and alerts | ⏳ Not started |
+| 8    | Develop simple mobile app dashboard for visualization and alerts | ⏳ Not started |
 | 8-9  | Collect preliminary usage data (CSV logs) from tests | ⏳ Planned |
 | 9-10 | Begin AI model training using collected data | ⏳ Not started |
 | 10-11 | Integrate AI model into backend or on-device inference | ⏳ Not started |
