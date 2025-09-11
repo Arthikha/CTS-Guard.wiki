@@ -1,6 +1,6 @@
 # System Architecture Diagram
 
-<img width="1000" height="420" alt="Archi_CTS" src="https://github.com/user-attachments/assets/c2ea7952-6ea3-4b18-a87a-94e2bfa854cf" />
+<img width="960" height="480" alt="System-architecture" src="https://github.com/user-attachments/assets/2918d33b-e768-4a82-a83b-3bdbe20b9bbd" />
 
 # State diagram
 
