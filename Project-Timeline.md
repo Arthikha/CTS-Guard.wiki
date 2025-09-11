@@ -12,4 +12,4 @@
 | 9-10 | Begin AI model training using collected data | ⏳ Not started |
 | 10-11 | Integrate AI model into backend or on-device inference | ⏳ Not started |
 | 11–12 | Integrate PPG/MAX30102 sensor and verify reading |⏳ Planned |
-| 12–13 | System testing, tuning, and documentation for submission/demo | ⏳ Not started |
+| 12–13 | Final system testing, tuning, and Documentations | ⏳ Not started |
