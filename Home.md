@@ -1,4 +1,5 @@
-📎 CTS-prevention-device
+📎 CTS-Guard
+
 Project Overview
 Carpal Tunnel Syndrome (CTS) is a common repetitive strain injury caused by prolonged or improper wrist and finger movement, especially during tasks like typing or using digital devices. This project aims to design and build a wearable system consisting of a wristband and a ring to monitor hand and wrist activity patterns for early detection and prevention of CTS.
 
