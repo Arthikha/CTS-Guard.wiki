@@ -11,8 +11,9 @@ The system uses IMU (Inertial Measurement Unit) sensors placed on both the wrist
 This system also includes integrating a mobile application for visualization. 
 
 Contents
-- Project Overview
-- System Architecture
-- Hardware Components
-- Testing Different Modules
-- Software component
+* Project Overview
+* System Architecture
+* Project Timeline
+* Hardware Components
+* Testing Different IMU Modules
+* Software
