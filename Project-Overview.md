@@ -13,6 +13,3 @@ Contents
 * [Project Overview](https://github.com/Arthikha/CTS-Guard/wiki/Project-Overview)
 * [System Architecture](https://github.com/Arthikha/CTS-Guard/wiki/System-Architecture)
 * [Project Timeline](https://github.com/Arthikha/CTS-Guard/wiki/Project-Timeline)
-* Hardware Components
-* Testing Different IMU Modules
-* Software
