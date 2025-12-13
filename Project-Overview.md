@@ -7,9 +7,4 @@ The system uses IMU (Inertial Measurement Unit) sensors placed on both the wrist
 * Static or improper wrist angles
 * Prolonged usage patterns
 
-This system also includes integrating a mobile application for visualization. 
-
-Contents
-* [Project Overview](https://github.com/Arthikha/CTS-Guard/wiki/Project-Overview)
-* [System Architecture](https://github.com/Arthikha/CTS-Guard/wiki/System-Architecture)
-* [Project Timeline](https://github.com/Arthikha/CTS-Guard/wiki/Project-Timeline)
+This system also includes integrating a mobile application for visualization.
