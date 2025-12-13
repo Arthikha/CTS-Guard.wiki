@@ -8,6 +8,6 @@
 | 5    | Test the coin cell motor | ✅ Completed |
 | 6–7  | Calibrate IMU (MPU6050) sensors for feedback and add BLE together | ✅ Completed |
 | 8-9  | Try and test with BMI160 as the IMU sensor | ✅ Completed |
-| 9    | Testing with power supply | 🔄 In progress |
+| 9    | Testing with power supply | ✅ Completed |
 | 10–12 | Documentations | ✅ Completed |
-| 13-14 | Develop mobile dashboard | 🔄 In progress |
+| 13-14 | Develop mobile dashboard | ✅ Completed |
