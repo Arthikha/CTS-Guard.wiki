@@ -25,3 +25,7 @@ The system is powered by a **3.7 V LiPo battery**, chosen for its high energy de
 ### System Integration
 
 All components are integrated to minimize size and weight, ensuring comfort during prolonged use. The wrist-mounted components are designed to be consolidated onto a compact PCB, further reducing bulk and improving wearability. This hardware architecture enables continuous monitoring, real-time feedback, and reliable wireless data transmission while maintaining low power consumption.
+
+
+
+<img width="356" height="272" alt="CTSdiag" src="https://github.com/user-attachments/assets/8ae0353d-a472-4984-aefb-f0cd8f6210e5" />
