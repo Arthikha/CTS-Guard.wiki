@@ -1,4 +1,5 @@
-* ### [Project Overview](https://github.com/Arthikha/CTS-prevention-device/wiki)
+* ### [Home](https://github.com/Arthikha/CTS-prevention-device/wiki)
+* ### [Project Overview](https://github.com/Arthikha/CTS-prevention-device/wiki/Project-Overview)
 * ### [Background and Problem Statement](https://github.com/Arthikha/CTS-prevention-device/wiki/Background-and-Problem-Statement)
 * ### [System Architecture](https://github.com/Arthikha/CTS-prevention-device/wiki/System-Architecture)
 * ### [Hardware Components](https://github.com/Arthikha/CTS-prevention-device/wiki/Hardware-Components)
