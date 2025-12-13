@@ -13,5 +13,4 @@ This system also includes integrating a mobile application for visualization.
 
 ## Prototype
 
-
-![img width="356" height="272", src = https://github.com/user-attachments/assets/96e34631-12bf-47a3-a3e2-1384c322a909)
+<img width="356" height="572" alt="CTSprototype" src="https://github.com/user-attachments/assets/c4d84777-33e9-426f-9297-b5f467a6b066" />
