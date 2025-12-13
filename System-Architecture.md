@@ -4,4 +4,4 @@
 
 # State diagram
 
-<img width="1750" height="556" alt="StateDiagram" src="https://github.com/user-attachments/assets/38b80b69-0613-4a67-922d-2ba9019f1266" />
+<img width="1750" height="456" alt="StateDiagram" src="https://github.com/user-attachments/assets/38b80b69-0613-4a67-922d-2ba9019f1266" />
