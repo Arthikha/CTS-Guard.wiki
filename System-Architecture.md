@@ -1,7 +1,7 @@
 # System Architecture Diagram
 
-<img width="990" height="495" alt="CTSArchitecture" src="https://github.com/user-attachments/assets/06546bb8-0e99-4e07-9f37-80d8dfd70e25" />
+<img width="2060" height="490" alt="CTS" src="https://github.com/user-attachments/assets/ad3faed6-68b3-46b6-880f-66f468823517" />
 
 # State diagram
 
-[![](https://img.plantuml.biz/plantuml/svg/RLB9JWCn3BtxAtnZKrK4WaCFg0iWLL1QTO43GgDquaB4DAaIJuVozJWp59LsBbcSzso_5xS3Ay_vCeFNqpTiD6wmhpC2Y6jvdP0DpYTzQnXRE785UHm-mMuumcuLgwJdienIDiuAT32QNPzVdME469MPRz80-x18dNfbmz9mKZwEZNqNThdTJKQN5utU9GQoEc3tyGvgm377c58oQwgYBzw4s6orbqdGLu0gIGqw9kbObMs-gx3GVw_O7ypmh6f8omlyWvMyZ3mdio3EjB2hDAvSuDmJQcBHARft497mREPUHVr9HsnOKomM3ue9KsSihhS0N3fs7Wu8zPQFAUHBYcx9tuXafQLfE6nOFaydKvTqLYjXtJjVAA-H7GxStCY_n_Yn6DLyCVVc1A1vj2VWi7H_yQTw-81gmO9KaNJK1DYjLq_l54e6oT8NOxuIbsK2QsVbqHL9Lx5atvHULwVqWz9FN2YJ1TX5RCTPe9EFdBKhB3RHEZQB3UOY1g0jhSNfXny0)](https://editor.plantuml.com/uml/RLB9JWCn3BtxAtnZKrK4WaCFg0iWLL1QTO43GgDquaB4DAaIJuVozJWp59LsBbcSzso_5xS3Ay_vCeFNqpTiD6wmhpC2Y6jvdP0DpYTzQnXRE785UHm-mMuumcuLgwJdienIDiuAT32QNPzVdME469MPRz80-x18dNfbmz9mKZwEZNqNThdTJKQN5utU9GQoEc3tyGvgm377c58oQwgYBzw4s6orbqdGLu0gIGqw9kbObMs-gx3GVw_O7ypmh6f8omlyWvMyZ3mdio3EjB2hDAvSuDmJQcBHARft497mREPUHVr9HsnOKomM3ue9KsSihhS0N3fs7Wu8zPQFAUHBYcx9tuXafQLfE6nOFaydKvTqLYjXtJjVAA-H7GxStCY_n_Yn6DLyCVVc1A1vj2VWi7H_yQTw-81gmO9KaNJK1DYjLq_l54e6oT8NOxuIbsK2QsVbqHL9Lx5atvHULwVqWz9FN2YJ1TX5RCTPe9EFdBKhB3RHEZQB3UOY1g0jhSNfXny0)
+<img width="1750" height="556" alt="StateDiagram" src="https://github.com/user-attachments/assets/38b80b69-0613-4a67-922d-2ba9019f1266" />
