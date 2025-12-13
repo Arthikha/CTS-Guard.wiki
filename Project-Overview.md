@@ -1,4 +1,4 @@
-📎 CTS-Guard
+# CTS-Guard
 
 Carpal Tunnel Syndrome (CTS) is a common repetitive strain injury caused by prolonged or improper wrist and finger movement, especially during tasks like typing or using digital devices. This project aims to design and build a wearable system consisting of a wristband and a ring to monitor hand and wrist activity patterns for early detection and prevention of CTS.
 
@@ -8,3 +8,10 @@ The system uses IMU (Inertial Measurement Unit) sensors placed on both the wrist
 * Prolonged usage patterns
 
 This system also includes integrating a mobile application for visualization.
+
+---
+
+## Prototype
+
+
+![CTSPrototype](https://github.com/user-attachments/assets/96e34631-12bf-47a3-a3e2-1384c322a909)
